@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.top{
+    height: 30vh;
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.bottom{
+    height: 70vh;
+    background-color: rgb(242, 242, 245);
+    margin-left: 160px;
+    margin-right: 160px;
+}
+
+.movable{
+    display: flex;
+    gap: 20px;
+    position: relative;
+    top: -30px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    width: 60%;
+}
+
+ul{
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    list-style: none;
+    color: #fff;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+li:first-child a{
+    background-color: rgb(180, 83, 18);
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 5px;
+
+}
+li:last-child a{
+    background-color: transparent;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 5px;
+    border: 2px solid white;
+}
+
+header div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: rgb(6, 27, 97);
+    margin-top: 50px;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    gap: 20px;
+}
+
+header div .try{
+    background-color: orange;
+    padding: 5px;
+    border-radius: 5px;
+    color: black;
+}
+
+header div .add{
+    background-color: rgb(216, 215, 213);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bottom-left{
+    background-color: white;
+    height: 60vh;
+    width: 50%;
+    box-shadow: 0 .5rem 1rem rgb(0, 0, 0, .3);
+    border-radius: 10px;
+}
+.bottom-right{
+    background-color: white;
+    height: 60vh;
+    width: 50%;
+    box-shadow: 0 .5rem 1rem rgb(0, 0, 0, .3);
+    border-radius: 10px;
+}
+.con-1{
+    background-color: aliceblue;
+    height: 10vh;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+}
+.con-2{
+    background-color: #fff;
+    height: 40vh;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    
+}
+.con-3{
+    background-color: blue;
+    height: 10vh;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: medium;
+    color: white;
+
+}
+
+@media screen and (max-width: 822px) {
+    .movable{
+        flex-direction: column;
+        top: -10px;
+    }
+
+    .bottom-left{
+        background-color: white;
+        width: 100%;
+    }
+    .bottom-right{
+        background-color: white;
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 642px) {
+    .bottom{
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+    header {
+        width: 90%;
+    }
+}
